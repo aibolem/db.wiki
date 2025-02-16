@@ -37,3 +37,8 @@ gamle Svalbardiaჼ heller $vÄlbÅRdh"იჼ
 
 
 https://soundcloud.com/irakli-bardavelidze-7-28/man_i_tigernjackan_med_hudd_art
+
+[![image](https://github.com/user-attachments/assets/75c0b3ac-f687-47fa-b2f7-e1f84ad2013f)
+](https://soundcloud.com/irakli-bardavelidze-7-28)
+
+₾ი ბ.
