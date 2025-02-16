@@ -2,6 +2,9 @@
 
 #### [Verser PÅ Nordic](https://audio.com/ibml/audio/20240625-100722-vem-som-skappat-det-himlavalvet) 
 
+![image](https://github.com/user-attachments/assets/b6a9c77d-2b28-4c88-9647-7a162bc5e7d1)
+
+
 https://audio.com/ibml/audio/20240625-100722-vem-som-skappat-det-himlavalvet
 
 ![image](https://github.com/user-attachments/assets/e178d1af-998b-490a-9d9d-e19067d836f0)
