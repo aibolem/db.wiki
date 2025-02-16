@@ -25,3 +25,6 @@ gamle Svalbardiaჼ heller $vÄlbÅRdh"იჼ
 #### https://dbard.gitbook.io/man-in-the-panthers-skin/
 
 ![image](https://github.com/user-attachments/assets/d756088d-e0ce-4b51-96da-f531303987fd)
+
+![image](https://github.com/user-attachments/assets/953524e6-a409-418f-99a9-a665534b0e70)
+
