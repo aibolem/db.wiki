@@ -31,3 +31,9 @@ gamle Svalbardiaჼ heller $vÄlbÅRdh"იჼ
 
 ![image](https://github.com/user-attachments/assets/953524e6-a409-418f-99a9-a665534b0e70)
 
+... moore from that book:
+
+... mer från böken:
+
+
+https://soundcloud.com/irakli-bardavelidze-7-28/man_i_tigernjackan_med_hudd_art
