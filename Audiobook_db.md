@@ -41,4 +41,42 @@ https://soundcloud.com/irakli-bardavelidze-7-28/man_i_tigernjackan_med_hudd_art
 [![image](https://github.com/user-attachments/assets/75c0b3ac-f687-47fa-b2f7-e1f84ad2013f)
 ](https://soundcloud.com/irakli-bardavelidze-7-28)
 
+___
+20250223 
+___
+
+![image](https://github.com/user-attachments/assets/e1db05df-2eb7-4761-b8b4-0932440553e6)
+
+
+البداية.
+الذي خلق العالم بقوة عظمى،
+في الأعلى، تمتلئ الكائنات بالأرواح، التي تم نفخها من السماء،
+نحن البشر، قد وهبنا العالم، ولدينا عدد لا يحصى من الألوان.
+تიتი
+
+TTS 
+
+TEXT TO SPEECH "RA"
+
+https://audio.com/ibml/audio/almharb-tho-jld-alnmr
+
+![image](https://github.com/user-attachments/assets/550a80b8-8906-4be9-84e1-9717a88d139b)
+
+___
+___
+
+TTS KA
+
+ვეფხისტყაოსანი.
+დასაწყისი.
+რომელმან შექმნა სამყარო ძალითა მით ძლიერითა,
+ზეგარდმო არსნი სულითა ყვნა ზეცით მონაბერითა,
+ჩვენ, კაცთა, მოგვცა ქვეყანა, გვაქვს უთვალავი ფერითა,
+მისგან არს ყოვლი ხელმწიფე სახითა მის მიერითა. 
+
+https://audio.com/ibml/audio/vefkhistkaosani-tts
+
+![image](https://github.com/user-attachments/assets/589e18fc-a88f-4e77-8bba-204219785ac2)
+
+
 ₾ი ბ.
