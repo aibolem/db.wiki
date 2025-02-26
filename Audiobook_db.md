@@ -62,6 +62,11 @@ https://audio.com/ibml/audio/almharb-tho-jld-alnmr
 
 ![image](https://github.com/user-attachments/assets/550a80b8-8906-4be9-84e1-9717a88d139b)
 
+https://web.archive.org/web/20151118030959/https://ar.wikipedia.org/wiki/%D8%A3%D8%B5%D9%88%D8%A7%D8%AA_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9#cite_note-1
+
+https://ar.wikipedia.org/wiki/أصوات_العربية
+
+
 ___
 ___
 
