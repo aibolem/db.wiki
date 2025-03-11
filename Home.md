@@ -1,7 +1,17 @@
-[Welcome to the db wiki!
-](https://github.com/aibolem/db/wiki/)
+# [Welcome to the db wiki!](https://github.com/aibolem/db/wiki/)
+
+On github
 
 https://github.com/aibolem/db/index.html
+
+On gitbook
+
+https://dbard.gitbook.io/man-in-the-panthers-skin/
+
+Many get that question: why great writhers quill arrived on Northen hemisphere cruency, but about his & her Jubile knows not so many; In fact they was our unified grand parants, at anyway mine if you are shamed for those relations or I do not know why ... because that manuskripts are understood not in range, they wrote it & I science I lived in Nordic Halfinseln asked my friends, which are many Philologues to visit me, but probably sudennly they not belive in that I do! 
+
+![image](https://github.com/user-attachments/assets/7ab19b06-d5a3-4f3d-ab60-413f0c8844ad)
+
 
 ![image](https://github.com/user-attachments/assets/bf5aa447-be76-43bf-8691-d9fe40376c3a)
 
