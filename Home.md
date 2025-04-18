@@ -4,7 +4,7 @@
 
 On github
 
-https://github.com/aibolem/db/index.html
+https://aibolem.github.io/db/index.html
 
 On gitbook
 
