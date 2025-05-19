@@ -31,6 +31,8 @@ https://github.com/aibolem/db/blob/gh-pages/b/ard/gen/ck/od/hom/os/c/api/ens/och
 
 ![image](https://github.com/user-attachments/assets/d8823605-b5c7-4d63-a4d9-5bcace6649a9)
 
+need fix errors
 
 https://aibolem.github.io/db/b/ard/gen/ck/od/hom/os/c/api/ens/och/rom/os/om/e/17/grc/h/38/p/14/pa/indexI.html
 
+![image](https://github.com/user-attachments/assets/bdb74063-a1a6-4b18-8d00-39969325f056)
