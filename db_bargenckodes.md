@@ -37,6 +37,6 @@ https://aibolem.github.io/db/b/ard/gen/ck/od/hom/os/c/api/ens/och/rom/os/om/e/17
 
 ![image](https://github.com/user-attachments/assets/bdb74063-a1a6-4b18-8d00-39969325f056)
 
-![https://web.archive.org/web/*/https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html*]
+![https://web.archive.org/web/*/https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html*]()
 
-![https://web.archive.org/web/sitemap/https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html]
+![https://web.archive.org/web/sitemap/https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html]()
