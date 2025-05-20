@@ -113,6 +113,6 @@ link: [cklick](https://www.ncbi.nlm.nih.gov/nuccore/568815581?report=graph&track
 
 ___
 
-# L:\Clones_github\bargenckod\ncbi
+# [lokalt](L:\Clones_github\bargenckod\ncbi)   L:\Clones_github\bargenckod\ncbi
 ___
 
