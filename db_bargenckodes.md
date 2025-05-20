@@ -40,3 +40,73 @@ https://aibolem.github.io/db/b/ard/gen/ck/od/hom/os/c/api/ens/och/rom/os/om/e/17
 <!--https://web.archive.org/web/*/https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html*-->
 
 <!--https://web.archive.org/web/sitemap/https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html-->
+
+___
+___
+
+# readme 
+
+https://github.com/aibolem/db/blob/gh-pages/b/ard/gen/ck/od/hom/os/c/api/ens/och/rom/os/om/e/17/grc/h/38/p/14/pa/readme.md
+
+# Homo sapiens chromosome 17, GRCh38.p14 Primary Assembly
+
+iframed: https://aibolem.github.io/db/b/ard/gen/ck/od/hom/os/c/api/ens/och/rom/os/om/e/17/grc/h/38/p/14/pa/indexI.html
+
+other view: https://aibolem.github.io/db/b/ard/dae/wve/lli/d3e/index2.html
+
+# Symmetric example, like @: https://github.com/aibolem/conlanging-solresol-austereich/blob/master/solresol/symmetric.svg
+
+Pitch constellations of five symmetric scales.
+
+<img src="https://github.com/aibolem/conlanging-solresol-austereich/blob/master/solresol/symmetric.svg" height="300px"/>
+
+[Chromatic Scale](https://en.wikipedia.org/wiki/Chromatic_circle)
+
+<img src="https://github.com/aibolem/conlanging-solresol-austereich/blob/master/solresol/Pitch_class_space.svg" height="300px"/>
+
+E:/Users/XTreme.ws/Pictures/Solar%20Audio/41598_2017_18150_Fig1_HTML.webp
+
+![image](https://github.com/user-attachments/assets/28576185-a034-411a-b37b-66dd16cce5f1)
+
+
+![image](https://github.com/user-attachments/assets/e38a0788-037a-4208-9b29-c67a5b0906fe)
+
+https://en.wikipedia.org/wiki/Octatonic_scale
+
+https://en.wikipedia.org/wiki/Scale_(music)
+
+![image](https://github.com/user-attachments/assets/d1e068bb-3250-4f4f-aeb6-93731bf8dae9)
+
+
+https://en.wikipedia.org/wiki/Symmetric_scale
+
+![image](https://github.com/user-attachments/assets/3339d4d8-0111-422e-99fe-d2edf1c66509)
+
+https://en.wikipedia.org/wiki/Anhemitonic_scale
+
+Hungarian (Maguar ი тэсЛА ) minor scale on C, a cohemitonic scale.
+
+![image](https://github.com/user-attachments/assets/335b5e76-2055-4516-93ad-b9d921f75cab)
+
+
+
+### NCBI Reference Sequence: NC_000017.11
+
+[GenBank](https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.11?report=genbank)
+
+[cgraphicchart](https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.11?report=graph)
+
+[FASTA](https://www.ncbi.nlm.nih.gov/nuccore/NC_000017.11?report=fasta
+
+
+
+link: [cklick](https://www.ncbi.nlm.nih.gov/nuccore/568815581?report=graph&tracks=[key:sequence_track,name:Sequence,display_name:Sequence,id:STD649220238,annots:Sequence,ShowLabel:false,ColorGaps:false,shown:true,order:1][key:gene_model_track,name:Genes---Unnamed,display_name:Genes,id:STD2799631704,annots:Unnamed,Options:MergePairs,CDSProductFeats:true,NtRuler:true,AaRuler:true,HighlightMode:2,ShowLabel:true,shown:true,order:1053][key:SNP_track,name:SNP,display_name:SNP,id:STD3875911583,annots:SNP,Layout:Adaptive,shown:true,order:1054]&assm_context=GCF_000001405.40&v=7665560:7690349&c=003366&gflip=1&select=null&slim=0)
+
+
+
+[bargenckode modelle](https://pmc.ncbi.nlm.nih.gov/articles/PMC6735870/figure/F5/)
+
+[![image](https://github.com/user-attachments/assets/e3f2786c-6ef2-4787-9c33-6f8f6bcbf6dc)
+](https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=6735870_gkz489fig5.jpg)
+
+[direct](https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=6735870_gkz489fig5.jpg)
