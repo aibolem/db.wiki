@@ -40,3 +40,8 @@ I will fix it with text to speech too ... like on first page ... but if you like
 
 [![image](https://github.com/barionleg/js-speech-synthesis_Austereich/assets/102619282/4c6dac5b-6a07-4357-b948-acb834c90bcf)
 ](https://aibolem.github.io/db/asia/mps/mps00.html)
+
+https://github.com/aibolem/db/blob/gh-pages/b/ard/dae/wve/lli/d3e/ipacli.md
+
+https://github.com/aibolem/db/blob/gh-pages/b/ard/gen/ck/od/hom/os/c/api/ens/och/rom/os/om/e/17/grc/h/38/p/14/pa/readme.md
+
