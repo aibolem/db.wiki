@@ -110,3 +110,9 @@ link: [cklick](https://www.ncbi.nlm.nih.gov/nuccore/568815581?report=graph&track
 ](https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=6735870_gkz489fig5.jpg)
 
 [direct](https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=6735870_gkz489fig5.jpg)
+
+___
+
+# L:\Clones_github\bargenckod\ncbi
+___
+
