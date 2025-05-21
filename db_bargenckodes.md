@@ -1,5 +1,12 @@
 [db_bargenckodes](https://github.com/aibolem/db/wiki/db_bargenckodes)
 
+L:\Clones_github\bargenckod
+
+[Sequencing and Optical Genome Mapping for the Adventurous Chemist
+](https://pmc.ncbi.nlm.nih.gov/articles/PMC11673194/)
+
+https://pmc.ncbi.nlm.nih.gov/articles/instance/11673194/bin/im4c00060_si_001.pdf
+
 elgoog: pmc ncbi magnified image viewer
 
 https://www.ncbi.nlm.nih.gov/gdv/browser/help/
