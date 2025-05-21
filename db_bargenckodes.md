@@ -1,5 +1,7 @@
 [db_bargenckodes](https://github.com/aibolem/db/wiki/db_bargenckodes)
 
+optical mapping of DNA barcode
+
 L:\Clones_github\bargenckod
 
 [Sequencing and Optical Genome Mapping for the Adventurous Chemist
