@@ -1,5 +1,9 @@
 [db_bargenckodes](https://github.com/aibolem/db/wiki/db_bargenckodes)
 
+https://www.youtube.com/watch?v=qAFnxutDkfo
+
+![image](https://github.com/user-attachments/assets/7be6c6ce-cd39-43df-ae0f-4c16b81d6b86)
+
 https://github.com/aibolem/db/wiki/
 
 
