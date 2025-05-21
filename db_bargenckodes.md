@@ -1,5 +1,11 @@
 [db_bargenckodes](https://github.com/aibolem/db/wiki/db_bargenckodes)
 
+elgoog: pmc ncbi magnified image viewer
+
+https://www.ncbi.nlm.nih.gov/gdv/browser/help/
+
+issue tips: https://github.com/wanghaisheng/healthcaredatastandard/issues/2
+
 ## [Руководство OMTools v1.4](https://github.com/barionleg/omtools/wiki/Home)
 
 https://barionleg.github.io/omtools/OMToolsManual_uR.pdf
