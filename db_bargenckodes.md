@@ -1,5 +1,11 @@
 [db_bargenckodes](https://github.com/aibolem/db/wiki/db_bargenckodes)
 
+## [Руководство OMTools v1.4](https://github.com/barionleg/omtools/wiki/Home)
+
+https://barionleg.github.io/omtools/OMToolsManual_uR.pdf
+
+![image](https://github.com/user-attachments/assets/39eb03ba-bf53-440f-aa56-78c9927b71fc)
+
 https://www.youtube.com/watch?v=qAFnxutDkfo
 
 ![image](https://github.com/user-attachments/assets/7be6c6ce-cd39-43df-ae0f-4c16b81d6b86)
