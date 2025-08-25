@@ -7,9 +7,14 @@
 ![image](https://github.com/user-attachments/assets/b6a9c77d-2b28-4c88-9647-7a162bc5e7d1)
 
 Vem_som_skappat_det_himlavalvet med sitt makt och kraft igenom
+
 övan på är me maktigt sällan och vidarkommit åt levanden,
+
 gav till mannen gått det landet fullt med oberäknad färger,
+
 och vid slutet av det eran länk han varje kung och jarlar.
+
+
 
 
 
