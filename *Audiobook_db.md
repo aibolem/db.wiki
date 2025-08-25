@@ -12,16 +12,32 @@ APprO på det
 
 Vem_som_skappat_det_himlavalvet med sitt makt och kraft igenom
 
-övan på är me maktigt sällan och vidarkommit åt levanden,
+övan på är med maktigt sällan og vidarkommit åt levanden,
 
 gav till mannen gått det landet fullt med oberäknad färger,
 
 och vid slutet av det eran länk han varje kung och jarlar.
 
+___
 
- ansiktet åt det varje kropp, herr goda runor är ditt verk 
+___
 
- övertygande illa grupp, skydd mig og kraft ge till ditt oss, 
+
+huere skitt skriven online ... förmodlingen radiohuliganens påverkande! här inget gnistan av demokratin, radiohuliganer tyker det bra att ha telefongen utan något knappe, hellst svarsknapp ... 
+
+tja, radiohuliganer från andra kontinum ...
+
+... dock vem styr i det rejaliteten i den här kontinumet är oklart ...
+
+... mina multiples Wesirarinna är borta och cycklar ej heller ...
+
+jag kommer att stoppa 🛑 JÅ₽EÖN "i'm'Piratvörs🏴󠁧󠁢󠁥󠁮󠁧󠁿"  Личница и Личники пусть шкурят наличники в застройке ჼУниДВÆРCiTY ...
+
+
+
+ [ansiktet åt det varje kropp, herr goda runor är ditt verk 
+
+ övertygande illa grupp, skydd mig og kraft ge till ditt oss, ]
   
 
 ჰე ღმერთო ერთო, შენ შეჰქმენ სახე ყოვლისა ტანისა,
