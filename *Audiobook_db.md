@@ -16,6 +16,7 @@ och vid slutet av det eran länk han varje kung och jarlar.
 
 
  ansiktet åt det varje kropp, herr goda runor är ditt verk 
+
  övertygande illa grupp, skydd mig og kraft ge till ditt oss, 
   
 
