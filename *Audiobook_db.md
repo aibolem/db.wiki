@@ -15,8 +15,14 @@ gav till mannen gått det landet fullt med oberäknad färger,
 och vid slutet av det eran länk han varje kung och jarlar.
 
 
+ ansiktet åt det varje kropp, herr goda runor är ditt verk 
+ övertygande illa grupp, skydd mig og kraft ge till ditt oss, 
+  
 
-
+ჰე ღმერთო ერთო, შენ შეჰქმენ სახე ყოვლისა ტანისა,
+შენ დამიფარე, ძლევა მეც დათრგუნვად მე სატანისა,
+მომეც მიჯნურთა სურვილი, სიკვდიმდე გასატანისა,
+ცოდვათა შემსუბუქება, მუნ თანა წასატანისა. 
 
 
 https://audio.com/ibml/audio/20240625-100722-vem-som-skappat-det-himlavalvet
