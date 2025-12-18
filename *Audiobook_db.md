@@ -1,5 +1,10 @@
 ## [Audiobook_db](https://github.com/aibolem/db/wiki/*Audiobook_db)
 
+https://aibolem.github.io/db/asia/mps/mps001.html
+
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/d77eb1a6-9555-4c1e-8dc1-3d1f51447c60" />
+
+
 "PARISi TRAVALLIERS" på ett r° liknande gatulampan vid vägskrivet  KM/H, vilket kan det vara kmp/h²o, men ej mil pro hour or promill i hourran, dock som jag remembæread a few dygn ago, att hästighet även av häst (🐴), mättas ej bara med längder delad på ⌚ tider från punkt A (🅰) till punk av b (🆎); sönst vie ett meteo (⛈) sond runtomkring åkat av själv rörd Jurdet, då mättas allt fler an längst och tid.
 
 APprO på det 
