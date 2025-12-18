@@ -1,5 +1,7 @@
 ## [Audiobook_db](https://github.com/aibolem/db/wiki/*Audiobook_db)
 
+Knight in Tigers Skin (Artificiel)
+
 https://aibolem.github.io/db/asia/mps/mps001.html
 
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/d77eb1a6-9555-4c1e-8dc1-3d1f51447c60" />
