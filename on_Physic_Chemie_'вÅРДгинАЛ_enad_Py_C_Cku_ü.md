@@ -1,6 +1,10 @@
 [on_Physic_Chemie_'вÅРДгинАЛ_enad_Py_C_Cku_ü](https://github.com/aibolem/db/wiki/on_Physic_Chemie_'вÅРДгинАЛ_enad_Py_C_Cku_ü)
 
-on Physic Chemie d'вÅРДгинАЛ enad Русский (Pycckuü on Translit, enlight: lika symbolerna på different scientific languages från landguageos ...
+©µбÆRuЯ ჭაღარაა და ჩემია ი©'ÅLASKA'стан²ი ერთადაც!
+
+(თქვენნის წინაპრების ვოგი, ტალღა ველი ჩემსთ განვლილი, მინდა გითხრად მე ყოველის'იტყვიან ... მაგრამ თქვენს გულგრილობას საზღვარი აქვს და ღა ...)
+
+D'on Physic Chemie d'вÅРДгинАЛ enad Русский (Pycckuü on Translit, enlight: lika symbolerna på different scientific languages från landguageos ...
 
 [link to webb litt place](https://www.litres.ru/book/shota-rustaveli/vityaz-v-tigrovoy-shkure-133283/chitat-onlayn/)
 
