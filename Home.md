@@ -1,5 +1,7 @@
 # [Welcome to the db wiki!](https://github.com/aibolem/db/wiki/)
 
+[indexed wiki](https://github-wiki-see.page/m/aibolem/db/wiki/)
+
 # db_MAN_i_Tigerns_Hud_or_Panthers_Skin_even_Man_i_Tigerjackan
 
 On github
