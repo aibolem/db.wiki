@@ -1,8 +1,10 @@
-on_Physic_Chemie_'вÅРДгинАЛ_enad_Py_C_Cku_ü
+[on_Physic_Chemie_'вÅРДгинАЛ_enad_Py_C_Cku_ü](https://github.com/aibolem/db/wiki/on_Physic_Chemie_'вÅРДгинАЛ_enad_Py_C_Cku_ü)
 
 on Physic Chemie d'вÅРДгинАЛ enad Русский (Pycckuü on Translit, enlight: lika symbolerna på different scientific languages från landguageos ...
 
 [link to webb litt place](https://www.litres.ru/book/shota-rustaveli/vityaz-v-tigrovoy-shkure-133283/chitat-onlayn/)
+
+d'b Å PyccTABeLu's wBelljus hÄLPing                                                        nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnneveRyBody, if macter knows on wich landgeoA.g. to read, llllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll'ikkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkA.℞.d.:
 
 Он, что создал свод небесный, он, что властию чудесной
 Людям дух дал бестелесный, – этот мир нам дал в удел.
