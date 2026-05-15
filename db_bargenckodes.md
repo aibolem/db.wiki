@@ -141,3 +141,20 @@ ___
 # [lokalt](L:\Clones_github\bargenckod\ncbi)   L:\Clones_github\bargenckod\ncbi
 ___
 
+
+https://www.ensembl.org/Homo_sapiens/Info/Index
+
+genes ensembl releases:
+
+[Ensembl Bacteria](http://bacteria.ensembl.org/)
+
+[Ensembl Fungi](http://fungi.ensembl.org/)
+
+[Ensembl Plants](http://plants.ensembl.org/)
+
+[Ensembl Protists](http://protists.ensembl.org/)
+
+[Ensembl Metazoa](http://metazoa.ensembl.org/)
+
+[Ensembl Variant Effect Predictor (VEP)](https://www.ensembl.org/info/docs/tools/vep/)
+
