@@ -158,3 +158,4 @@ genes ensembl releases:
 
 [Ensembl Variant Effect Predictor (VEP)](https://www.ensembl.org/info/docs/tools/vep/)
 
+### [ბაპას ერი იкоРеек ₾'ASCii ](https://github.com/barionleg/Georgien.fr/wiki)
