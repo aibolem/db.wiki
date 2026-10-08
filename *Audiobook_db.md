@@ -19,13 +19,13 @@ APprO på det
 
 ![image](https://github.com/user-attachments/assets/b6a9c77d-2b28-4c88-9647-7a162bc5e7d1)
 
-Vem_som_skappat_det_himlavalvet med sitt makt och kraft igenom
+_**Vem_som_skappat_det_himlavalvet med sitt makt och kraft igenom**_
 
-övan på är med maktigt sällan og vidarkommit åt levanden,
+_**övan på är med maktigt sällan og vidarkommit åt levanden,**_
 
-gav till mannen gått det landet fullt med oberäknad färger,
+_**gav till mannen gått det landet fullt med oberäknad färger,**_
 
-och vid slutet av det eran länk han varje kung och jarlar.
+_**och vid slutet av det eran länk han varje kung och jarlar.**_
 
 ___
 
