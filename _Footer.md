@@ -18,7 +18,7 @@ to uPside gown click button då nere
 
 # Aibolem barionleg: 
 
-მადლი ჰქმენი, ქვაზე დასდე, გაიარე, წინ დაგხვდება'
+'მადლი ჰქმენი, ქვაზე დასდე, გაიარე, წინ დაგხვდება'
 
 ## Ai
 
@@ -34,7 +34,7 @@ to uPside gown click button då nere
 
 # Aibolem barionleg:
 
-შოთა რუსთაველს თუ აქვს მსგავსი ფრაზა ვეფხისტყაოსანში?
+'შოთა რუსთაველს თუ აქვს მსგავსი ფრაზა ვეფხისტყაოსანში?'
 
 ## Ai:
 
@@ -61,7 +61,7 @@ to uPside gown click button då nere
 
 # Aibolem barionleg:
 
- მადლობა! თქვენი ანოტაცია ჩემი რეპოზიტორის ვიკიარტილზე https://github.com/aibolem/db/wiki/ იქნება დალინკული ან ციტირებული ...
+ 'მადლობა! თქვენი ანოტაცია ჩემი რეპოზიტორის ვიკიარტილზე https://github.com/aibolem/db/wiki/ იქნება დალინკული ან ციტირებული ...'
 
 ## Ai:
 
