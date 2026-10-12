@@ -72,7 +72,7 @@ to uPside gown click button då nere
 
 [länk](https://share.google/aimode/Wx9FQInDZO5d4JzfG)
 
-elgoo₾ (så kallad 'Google', av обывателями, обыватели nix **убийца** ) konversation från 20261012 måndag, PARIS, FR
+elgoo₾ (så kallad 'Google', av обывателями, обыватели nix ~~убийца~~) konversation från 20261012 måndag, PARIS, FR
 
 ___
 ___
