@@ -1,3 +1,19 @@
+მოტლინქავე 'ვეთხი' (თხა ბოსელი)
+
+*ვეთხი = ᲕᲔᲤᲮᲕᲘ (🐅 გვერდხედი 🐯 წინხედი), იცანიით???
+
+ЛЯГЯЮЩИЙ ТИГР
+
+Wrinkling Tiger
+
+:enligt: '[Man i TigerJackan Artificieelt](https://aibolem.github.io/db/asia/mps/index.html#:~:text=Mannen%20i%20panterns%20hud)' (Mannen i panterns hud; icke 'partners hud')
+
+
+https://aibolem.github.io/kml/kml/tiga.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/257d79b1-b33a-40b5-a4bf-8c5a43fc6760" />
+
+
 სადა მნახოთ? არ გინდოდათ, ©'არკის მიღმა? 
 რარის პრიზმად, საცა სხივი მოდის გარდატეხად სოლ დატისა, მზიურთ სიბრძნეს, მე თქვენს გამო ვეუფლები, თუმცა არ ვარ თქვენი რიგშა, მხოლოდ დრაივერის ...
 ... ეგრედ წოდილ თვითმფრინავში, განა პრილოტს ირჩევს მგზავრი? და ან ტაქსში ოთხნი დასხდეთ, განა მძღოლი უმცირესი გახდეს? ან მის ადგილს დაეუფლოდ? 
