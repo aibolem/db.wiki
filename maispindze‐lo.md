@@ -54,4 +54,14 @@ ex.: Иосиф Виссарионович = JOSEPH BESSARIONOVICH ...
 
 <img width="911" height="386" alt="image" src="https://github.com/user-attachments/assets/abbea2d2-55ee-4ec8-a21c-dabb5febb0ad" />
 
+___
+___
+
+
+#  https://www.facebook.com/internetbard
+
+<img width="960" height="769" alt="image" src="https://github.com/user-attachments/assets/2e99fbc6-4e8a-4bb8-8a35-bbd9306034b3" />
+
+
+<img width="111" height="108" alt="image" src="https://github.com/user-attachments/assets/8c44e4c3-b6e5-4422-a8b3-a64634de72c5" />
 
