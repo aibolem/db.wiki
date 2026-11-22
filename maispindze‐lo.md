@@ -48,7 +48,7 @@ motors are my grandmothers virgin name MOTOPCOBA written on Translit, because sy
 
 so it like a so called "Moscow" original name on Cyrillica МОСКВА written on cyrillic & exactly same copy on Traanslit MOCKBA ...
 Византиа
-... other examples: Bisantia = Византиа (ბიზანტია, ბიზანტირ, რის გაჟღერებაც ჟერ არ მსურს I), ВАБИЛОН & BABYLON ( who knews will understood ); more 
+... other examples: Bisantia = Византиа (ბიზანტია, ბიზანტირ, რის გაჟღერებაც ჟერ არ მსურს "აქინე"), ВАБИЛОН & BABYLON ( who knews will understood ); more 
 
 ex.: Иосиф Виссарионович = JOSEPH BESSARIONOVICH ... 
 
