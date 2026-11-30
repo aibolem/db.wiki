@@ -2,8 +2,8 @@
 
 https://www.youtube.com/watch?v=NWoJH2n28S4
 
-<img width="920" height="580" alt="image" src="https://github.com/user-attachments/assets/547c70fe-e345-429a-a05c-320be67c1869" />
-
+[<img width="920" height="580" alt="image" src="https://github.com/user-attachments/assets/547c70fe-e345-429a-a05c-320be67c1869" />
+](https://www.youtube.com/watch?v=NWoJH2n28S4)
 
 # [легирование, сплавление (legering, smältning av kisel)](https://github.com/aibolem/db/wiki/legering_av_kisel)[ кремния типа p & тип n](https://www.google.com/search?q=%D0%BB%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BA%D1%80%D0%B5%D0%BC%D0%BD%D0%B8%D1%8F+%D1%82%D0%B8%D0%BF%D0%B0+p+%D1%82%D0%B8%D0%BF+n&sca_esv=94f2bf66b2151743&aep=1&cs=0&biw=1280&bih=585&sxsrf=AKL5yDgJq3DKTnvJxVELXGH4KTdUIUNysw%3A1796065763418&ei=48kNa5SIGcWokdUPxPDFiAg&uact=5&oq=%D0%BB%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BA%D1%80%D0%B5%D0%BC%D0%BD%D0%B8%D1%8F+%D1%82%D0%B8%D0%BF%D0%B0+p+%D1%82%D0%B8%D0%BF+n&gs_lp=Egxnd3Mtd2l6LXNlcnAiOdC70LXQs9C40YDQvtCy0LDQvdC40LUg0LrRgNC10LzQvdC40Y8g0YLQuNC_0LAgcCDRgtC40L8gbjIEECEYFUjsYlC1DFi6TnADeACQAQCYAY4BoAGaBKoBAzAuNLgBA8gBAPgBAZgCAqACpwGYAwCIBgGSBwMxLjGgB-IDsgcDMC4xuAegAcIHBTItMS4xyAcMgAgB&sclient=gws-wiz-serp); 
 
