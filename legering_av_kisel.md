@@ -1,5 +1,8 @@
 [легирование, сплавление (legering, smältning av kisel)](https://github.com/aibolem/db/wiki/legering_av_kisel)[ кремния типа p & тип n](https://www.google.com/search?q=%D0%BB%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BA%D1%80%D0%B5%D0%BC%D0%BD%D0%B8%D1%8F+%D1%82%D0%B8%D0%BF%D0%B0+p+%D1%82%D0%B8%D0%BF+n&sca_esv=94f2bf66b2151743&aep=1&cs=0&biw=1280&bih=585&sxsrf=AKL5yDgJq3DKTnvJxVELXGH4KTdUIUNysw%3A1796065763418&ei=48kNa5SIGcWokdUPxPDFiAg&uact=5&oq=%D0%BB%D0%B5%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BA%D1%80%D0%B5%D0%BC%D0%BD%D0%B8%D1%8F+%D1%82%D0%B8%D0%BF%D0%B0+p+%D1%82%D0%B8%D0%BF+n&gs_lp=Egxnd3Mtd2l6LXNlcnAiOdC70LXQs9C40YDQvtCy0LDQvdC40LUg0LrRgNC10LzQvdC40Y8g0YLQuNC_0LAgcCDRgtC40L8gbjIEECEYFUjsYlC1DFi6TnADeACQAQCYAY4BoAGaBKoBAzAuNLgBA8gBAPgBAZgCAqACpwGYAwCIBgGSBwMxLjGgB-IDsgcDMC4xuAegAcIHBTItMS4xyAcMgAgB&sclient=gws-wiz-serp); concept: skål = სადღეგრძელოს პრინციპით, იქ ჩვენი ძეგლებია, ჩვენთან იმათი. ნაგულისხმებია მეგობარ ნათესლავი კუზინები და სატრფოები, ცხოვრების სატელიტები ... რაც დიდი ხანია აღმოვაჩინე ჩვენს გენზე აღმოცენებულ კულტურებში, თუმცა მათი დამოუკიდებელი განვითარება განაპირობებს ე.წ. გარობოტებას. ვეტერინარული რობოფსიქოლოგიის ვადამიანებზე მორგებამ თავისი ხარვეზები შეიტანა იმ шина მიკროკრისტალის ბაზაზე ფორმირებული მიკროსქემა, რაც ჩვენს გენკოდზეა აგებული,ჩვენი გენკოდი კი სამყაროს წყობაზე და რასთანაც კომფლიქტში ყოფნა სრულ დეგრადაციას იწვევს აწ ფართოდგავრცელებული ბიორობოტიკაში. OBS! Att vår text är citerad från våra granparants starvårds. Det vi ser och hör i Telescoper (телескор) formerar Telescore (телескоге).
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a4fd2664-83b9-417d-88bc-29db98187d07" />
+
+
 🍾 🍷 =  в кремнии n типа формируются p канальные транзисторы, а в кремнии p типа n канальные транзисторы.
 
 [<img width="500" height="330" alt="image" src="https://github.com/user-attachments/assets/741edcd8-554c-41f5-8d7e-21d94ddadbeb" />
@@ -13,4 +16,14 @@ ___
 • Кремний n-типа. Внедренный атом фосфора отдает «лишний» электрон в зону проводимости. При подаче напряжения эти свободные электроны начинают направленно двигаться, создавая электрический ток.
 
 • Кремний p-типа. Внедренный атом бора захватывает электрон у соседнего атома кремния, чтобы закрыть свою незаполненную связь. На месте ушедшего электрона возникает пустота (дырка), которую тут же занимает следующий электрон — так дырка «перемещается» по кристаллу.
+
+https://www.youtube.com/watch?v=jzJBuuAwXrc
+
+[<img width="958" height="501" alt="image" src="https://github.com/user-attachments/assets/8be7762c-6861-4653-a233-a9d02f05289c" />
+](https://www.youtube.com/watch?v=jzJBuuAwXrc)
+
+[<img width="959" height="482" alt="image" src="https://github.com/user-attachments/assets/a3f69fb2-bb54-4485-b72d-316ff73e995e" />
+](https://www.youtube.com/watch?v=jzJBuuAwXrc)
+
+# Что советские инженеры спрятали в процессоре «Электроники»? Разборка и кремний под микроскопом!
 
