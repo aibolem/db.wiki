@@ -27,3 +27,11 @@ https://www.youtube.com/watch?v=jzJBuuAwXrc
 
 # Что советские инженеры спрятали в процессоре «Электроники»? Разборка и кремний под микроскопом!
 
+<img width="959" height="540" alt="image" src="https://github.com/user-attachments/assets/c46759e2-3aeb-4efd-86e8-16477b0aee15" />
+
+
+# Э три Д I Lёва draв technology buy ㄴЛu©ლeoHÅRDØ ძæ Винçиㄱ
+
+___ 1 cm ___
+
+<img width="596" height="488" alt="image" src="https://github.com/user-attachments/assets/388dad3c-48e0-4cdf-9e1b-c2eb08d66e44" />
